@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HalalHood — Coming Soon</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: #111111;
+      color: #ffffff;
+      min-height: 100vh;
+      display: flex;
+    }
+
+    .split-wrapper {
+      display: flex;
+      width: 100%;
+      min-height: 100vh;
+    }
+
+    /* Left Visual Panel */
+    .visual-side {
+      flex: 1;
+      background:
+        linear-gradient(135deg, rgba(17, 17, 17, 0.35), rgba(17, 17, 17, 0.85)),
+        url('https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=1400&q=80') center/cover no-repeat;
+      filter: grayscale(100%) contrast(110%);
+    }
+
+    /* Right Content Panel */
+    .content-side {
+      flex: 1;
+      background-color: #121212;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 3rem 4.5rem;
+    }
+
+    .brand {
+      font-size: 1.5rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: #ffffff;
+    }
+
+    .brand span {
+      color: #e94560;
+    }
+
+    .main-copy {
+      max-width: 480px;
+      margin: auto 0;
+    }
+
+    .main-copy h1 {
+      font-size: clamp(2.25rem, 4vw, 3.25rem);
+      font-weight: 700;
+      line-height: 1.15;
+      letter-spacing: -0.03em;
+      margin-bottom: 1rem;
+    }
+
+    .main-copy p.subtitle {
+      color: #b3b3b3;
+      font-size: 1rem;
+      line-height: 1.6;
+      margin-bottom: 2rem;
+    }
+
+    .notify-form {
+      display: flex;
+      width: 100%;
+      max-width: 440px;
+      margin-bottom: 0.85rem;
+    }
+
+    .notify-form input {
+      flex: 1;
+      padding: 0.95rem 1.15rem;
+      font-size: 0.95rem;
+      border: none;
+      outline: none;
+      background-color: #ffffff;
+      color: #111111;
+      border-radius: 2px 0 0 2px;
+    }
+
+    .notify-form input::placeholder {
+      color: #888888;
+    }
+
+    .notify-form button {
+      padding: 0.95rem 1.6rem;
+      font-size: 0.85rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      border: none;
+      background-color: #e94560;
+      color: #ffffff;
+      cursor: pointer;
+      border-radius: 0 2px 2px 0;
+      transition: background-color 0.2s ease;
+    }
+
+    .notify-form button:hover {
+      background-color: #d63651;
+    }
+
+    .form-note {
+      font-size: 0.85rem;
+      color: #777777;
+    }
+
+    .status-msg {
+      margin-top: 0.75rem;
+      font-size: 0.88rem;
+      color: #4ade80;
+      display: none;
+    }
+
+    .footer-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 1rem;
+      font-size: 0.85rem;
+      color: #777777;
+    }
+
+    .social-links {
+      display: flex;
+      align-items: center;
+      gap: 1.1rem;
+    }
+
+    .social-links span {
+      color: #999999;
+    }
+
+    .social-links a {
+      color: #b3b3b3;
+      text-decoration: none;
+      transition: color 0.2s ease;
+    }
+
+    .social-links a:hover {
+      color: #e94560;
+    }
+
+    @media (max-width: 900px) {
+      .split-wrapper {
+        flex-direction: column;
+      }
+
+      .visual-side {
+        min-height: 260px;
+        flex: none;
+      }
+
+      .content-side {
+        padding: 2.5rem 1.75rem;
+        gap: 3rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="split-wrapper">
+    <!-- Left Black & White Image Panel -->
+    <div class="visual-side" role="img" aria-label="HalalHood preview background"></div>
+
+    <!-- Right Dark Content Panel -->
+    <div class="content-side">
+      <div class="brand">HalalHood<span>.</span></div>
+
+      <main class="main-copy">
+        <h1>Under Construction</h1>
+        <p class="subtitle">
+          Our website is currently undergoing scheduled development. We should be launching shortly. Thank you for your patience.
+        </p>
+
+        <form class="notify-form" id="notifyForm">
+          <input type="email" id="emailInput" placeholder="Enter your email" required />
+          <button type="submit">Notify Us</button>
+        </form>
+        <p class="form-note">Sign up now to get early notification of our launch date!</p>
+        <p class="status-msg" id="statusMsg">Thanks! We'll notify you as soon as HalalHood goes live.</p>
+      </main>
+
+      <footer class="footer-bar">
+        <div class="social-links">
+          <span>Stay in touch :</span>
+          <a href="#" aria-label="Instagram">Instagram</a>
+          <a href="#" aria-label="X / Twitter">X</a>
+          <a href="#" aria-label="Facebook">Facebook</a>
+        </div>
+        <div>© 2026 HalalHood</div>
+      </footer>
+    </div>
+  </div>
+
+  <script>
+    document.getElementById('notifyForm').addEventListener('submit', function (e) {
+      e.preventDefault();
+      const input = document.getElementById('emailInput');
+      const status = document.getElementById('statusMsg');
+      if (input.value.trim()) {
+        status.style.display = 'block';
+        input.value = '';
+      }
+    });
+  </script>
+</body>
+</html>
